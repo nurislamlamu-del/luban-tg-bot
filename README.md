@@ -2,7 +2,7 @@
 
 <div align="center">
 
-## **[@lamuyabot](https://t.me/lamuyabot)**
+## **[@lamuyabot](https://t.me/lamu01_bot)**
 
 企业级Telegram群组管理系。
 
